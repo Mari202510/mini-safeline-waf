@@ -221,9 +221,6 @@ Developed as a Cyber Security project to explore web application security, reque
 ## Screenshots
 
 ### Security Dashboard
+![Security Dashboard](./screenshots/dashboard.png)
 
-![MiniSafeLine Dashboard](c:\Users\maria\OneDrive\Pictures\Screenshots\dashboard.png.png)
-
-### Security Logs
-
-![Security Logs](c:\Users\maria\OneDrive\Pictures\Screenshots\security-logs.png.png)
+![Security Logs](./screenshots/security-logs.png)
